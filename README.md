@@ -4,10 +4,10 @@ A responsive product and download website for **K Code**, the native Android pla
 
 ## Design
 
-- Forest green, warm cream and muted gold visual identity
+- Forest green, clean white, warm cream and orange visual identity
 - Responsive desktop navigation and accessible mobile hamburger menu
 - App overview, features, technical compatibility and developer profile
-- No emoji or icon-font dependency
+- No emoji, arrow glyphs or icon-font dependency
 - Reduced-motion support and keyboard-accessible navigation
 
 ## Stack
